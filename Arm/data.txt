@@ -1,0 +1,40 @@
+Kernel: my_kernel
+Sizes: 17
+
+==> ./mm --kernel=my_kernel --size=32 --reps=10
+   my_kernel         32 2.6117
+==> ./mm --kernel=my_kernel --size=64 --reps=10
+   my_kernel         64 10.4853
+==> ./mm --kernel=my_kernel --size=128 --reps=10
+   my_kernel        128 17.1205
+==> ./mm --kernel=my_kernel --size=255 --reps=10
+   my_kernel        255 19.4706
+==> ./mm --kernel=my_kernel --size=256 --reps=10
+   my_kernel        256 23.8776
+==> ./mm --kernel=my_kernel --size=510 --reps=10
+   my_kernel        510 22.1943
+==> ./mm --kernel=my_kernel --size=512 --reps=10
+   my_kernel        512 23.7662
+==> ./mm --kernel=my_kernel --size=513 --reps=10
+   my_kernel        513 21.1544
+==> ./mm --kernel=my_kernel --size=768 --reps=10
+   my_kernel        768 21.7326
+==> ./mm --kernel=my_kernel --size=769 --reps=10
+   my_kernel        769 23.2957
+==> ./mm --kernel=my_kernel --size=1023 --reps=10
+   my_kernel       1023 22.4961
+==> ./mm --kernel=my_kernel --size=1024 --reps=10
+   my_kernel       1024 24.0894
+==> ./mm --kernel=my_kernel --size=1025 --reps=10
+   my_kernel       1025 22.4986
+==> ./mm --kernel=my_kernel --size=1033 --reps=10
+   my_kernel       1033 23.3891
+==> ./mm --kernel=my_kernel --size=2047 --reps=10
+   my_kernel       2047 22.9043
+==> ./mm --kernel=my_kernel --size=2048 --reps=10
+   my_kernel       2048 23.4153
+==> ./mm --kernel=my_kernel --size=2049 --reps=10
+   my_kernel       2049 22.8236
+
+Successful runs: 11; Failed: 0
+Average over 11 runs: 22.8696

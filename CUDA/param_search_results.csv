@@ -1,0 +1,11 @@
+config,gflops,occupancy,regs,smem,params
+bx32_by8_tm8_tn4_tk8,4853.899486,2,106,14592,"bx=32 by=8 tm=8 tn=4 tk=8"
+bx32_by8_tm8_tn4_tk16,5181.688314,2,106,14592,"bx=32 by=8 tm=8 tn=4 tk=16"
+bx32_by8_tm8_tn8_tk8,3998.845370,1,168,22784,"bx=32 by=8 tm=8 tn=8 tk=8"
+bx32_by8_tm8_tn8_tk16,4036.907849,1,168,22784,"bx=32 by=8 tm=8 tn=8 tk=16"
+bx32_by16_tm4_tn4_tk8,3452.406562,1,70,14592,"bx=32 by=16 tm=4 tn=4 tk=8"
+bx32_by16_tm4_tn4_tk16,3468.576423,1,70,14592,"bx=32 by=16 tm=4 tn=4 tk=16"
+bx32_by16_tm4_tn8_tk8,2805.664237,1,122,22784,"bx=32 by=16 tm=4 tn=8 tk=8"
+bx32_by16_tm4_tn8_tk16,2919.214307,1,122,22784,"bx=32 by=16 tm=4 tn=8 tk=16"
+bx32_by16_tm8_tn4_tk8,4355.854488,1,102,20736,"bx=32 by=16 tm=8 tn=4 tk=8"
+bx32_by16_tm8_tn4_tk16,4299.481732,1,102,20736,"bx=32 by=16 tm=8 tn=4 tk=16"
